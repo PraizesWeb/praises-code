@@ -1,0 +1,482 @@
+* {
+    margin: 0 a;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body {
+    overflow: hidden;
+}
+.all {
+   
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    height: 100px;
+   
+
+}
+.head {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    align-items: center;
+    border: none;
+    width: 1200px;
+}
+.lg {
+    height: 80px;
+   
+}
+.a {
+    margin-left: 459px;
+}
+.hlink {
+    text-decoration: none;
+    color: black;
+}
+.hlink:hover {
+    color: #e68f38;
+}
+.btn1 {
+    height: 60px;
+    width: 170px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    background-color: #e68f38;
+    font-size: 16px;
+}
+.btn1:hover {
+    background-color:  #c4680c;
+    width: 172px;
+}
+.video-background-container {
+    position: relative;
+    width: auto;
+    height:150vh;
+    overflow: hidden;
+    
+   
+
+
+}
+#myVideo {
+    width: auto;
+    height: auto;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+.content-overlay {
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 150vh;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    text-align: center;
+    background-color:rgba(0,0,0,0.7) ;
+    border: 5px solid;
+    background-position: center;
+}
+.div-btn2 {
+    display: flex;
+    gap: 30px;
+}
+.Reservation-btn {
+    height: 50px;
+    width: 180px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    background-color: #e68f38;
+    font-size: 16px;
+}
+.Reservation-btn:hover {
+    background-color: #c4680c;
+}
+.Explore-btn {
+    height: 50px;
+    width: 180px;
+    border: 1px solid #e68f38;
+    border-radius: 30px;
+    color: white;
+    background-color: transparent;
+    font-size: 16px;
+}
+.Explore-btn:hover {
+    background-color: #c4680c;
+}
+.Bold-flav {
+    color: #e68f38;
+    position: absolute;
+    left: 450px;
+  
+}
+.Made-love {
+    color: white;
+    font-size: 100px;
+}
+.blend {
+    color: white;
+    font-size: 18px;
+    position: absolute;
+    left: 100px;
+    bottom: 290px;
+}
+.section-divider {
+    position: absolute;
+    right: 30%;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    z-index: 5;
+    overflow: hidden;
+    border: none;
+    border-bottom: 50px solid  rgb(241, 239, 239);
+    border-right: 250px solid transparent;
+    border-left: 250px solid transparent;
+}
+.second-container {
+    height: 170vh;
+    width: auto;
+    background-color: rgb(241, 239, 239);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.second-hero {
+    border:none;
+    width: 1200px;
+    display: flex;
+    gap: 50px;
+    margin-top: 110px;
+}
+.pot-container {
+    border:none;
+    width: 440px;  
+    height: 600px;
+    display: flex;
+    align-items: center;
+   
+}
+.pot{
+    height: 50px;
+}
+.span-real-bbq {
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.span-smoke {
+    font-size: 23px;
+}
+.span-weekend {
+    font-size: 21px;
+    color: gray;
+}
+.barb-1 {
+    margin-left: 60px;
+}
+
+.featured-content {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    font-size: 30px;
+    font-weight: bolder;
+    margin-top: 25px;
+}
+.pot-btn {
+    height: 50px;
+    width: 180px;
+    border: 1px solid #e68f38;
+    border-radius: 30px;
+    color: white;
+    background-color: #e68f38;
+    font-size: 16px;
+}
+.pot-btn:hover {
+    background-color:#c4680c;
+}
+.parallax-1 {
+    background-image:url("images/parallax-1.jpg") ;
+    height: 510px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+
+}
+.parallax-1-hero {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 510px;
+    width: 100%;
+    z-index: 1;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    background-color:rgba(0,0,0,0.7) ;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.taste {
+     color: #e68f38;
+     font-size: 30px;   
+     font-weight: bolder;
+}
+.dish {
+    color: white;
+    font-size: 50px;
+    font-weight: bolder;
+}
+.bold-species {
+    color: white;
+    font-size: 18px;
+}
+.parallax-1-content {
+    border:none;
+    height: 300px;
+    width: 690px;
+}
+.parallax-1-divider {
+    position: absolute;
+    right: 30%;
+    top: 0;
+    width: 0;
+    height: 0;
+    z-index: 5;
+    overflow: hidden;
+    border: none;
+    border-top: 50px solid  rgb(241, 239, 239);
+    border-right: 250px solid transparent;
+    border-left: 250px solid transparent;
+}
+.food-section {
+    height: 230vh;
+    display: flex;
+    align-items: center;
+    background-color: rgb(241, 239, 239);
+}
+.food-content {
+    display: grid;
+    gap: 100px;
+    width: 1200px;
+    margin: auto;
+    grid-template-columns: repeat(2, 550px);
+    grid-template-rows: repeat(3,300px);
+    justify-content: center;
+   
+}
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-food {
+    height: 290px;
+}
+.food-head {
+    font-size: 30px;
+    font-weight: bolder;
+}
+.food-money {
+    font-size: 30px;
+}
+.food-comment {
+    font-size: 20px;
+    color: rgb(105, 104, 104);
+}
+.parallax-2 {
+    background-image:url("images/parallax-2.jpg") ;
+    height: 100vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+
+}
+.parallax-2-hero {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    z-index: 1;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    background-color:rgba(0,0,0,0.8) ;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.drinks {
+    color: white;
+    font-size: 30px;   
+    font-weight: bolder;
+}
+.happy-hour {
+    color: #e68f38;
+    font-size: 50px;
+    font-weight: bolder;
+}
+.cocktails {
+    color: white;
+    font-size: 18px;
+}
+.week {
+    background-color: #e68f38;
+    font-size:20px ;
+    font-weight: bolder;
+}
+.reserve-table-btn {
+    height: 50px;
+    width: 180px;
+    border: 1px solid #e68f38;
+    border-radius: 30px;
+    color: white;
+    background-color: #e68f38;
+    font-size: 16px;
+}
+.reserve-table-btn:hover {
+    background-color:#c4680c;
+}
+.parallax-2-content {
+    border:none;
+    width: 690px;
+    height: 450px;
+}
+.cup-btn {
+    height:50px;
+}
+.parallax-2-divider {
+    position: absolute;
+    right: 30%;
+    bottom:0;
+    width: 0;
+    height: 0;
+    z-index: 5;
+    overflow: hidden;
+    border: none;
+    border-bottom: 50px solid  rgb(241, 239, 239);
+    border-right: 250px solid transparent;
+    border-left: 250px solid transparent;
+}
+.guest-container {
+    display: flex;
+    justify-content: center;
+    background-color:  rgb(241, 239, 239);
+    align-items: center;
+    height: 90vh;
+}
+.guest-hero {
+    width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    align-items: center;
+}
+.guest-grid {
+    display: grid;
+    grid-template-columns: repeat(4,290px);
+    gap:20px;
+}
+.box-comment {
+    height: 180px;
+    position: relative;
+}
+.gues-content {
+    width: 700px;
+    text-align: center;
+}
+.img-guest {
+    height: 20px;
+}
+.guest-says {
+    font-size: 50px;
+    font-weight: bolder;
+}
+.person-name {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    left: -20px;
+}
+.persons {
+    height: 150px;
+
+}
+.h-comment {
+    font-size: 20px;
+    color: rgb(94, 93, 93);
+}
+.namey {
+    font-size: 20px;
+}
+.last-container {
+    height: 100vh;
+}
+.contact-container {
+    background-image: url("images/tables.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+    position: relative;
+}
+.contact-hero {
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    width: 100%;
+    z-index: 1;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    background-color:rgba(0,0,0,0.7) ;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-image {
+    height: 30px;
+}
+.table-awaits {
+    color: white;
+    font-size: 50px;
+    font-weight: bolder;
+}
+.creative-drinks {
+    color: white;
+}
+.reserve-table-btn2 {
+    height: 50px;
+    width: 180px;
+    border: 1px solid #e68f38;
+    border-radius: 30px;
+    color: white;
+    background-color: #e68f38;
+    font-size: 16px;
+}
+.reserve-table-btn2:hover {
+    background-color:#c4680c;
+}
+.call {
+    color: white;
+    font-size: 30px;
+}
+.div-buttom {
+    background-color: black;
+    height: 20vh;
+    width: 100%;
+}
